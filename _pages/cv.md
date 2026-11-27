@@ -36,8 +36,10 @@ Work Experience
 
 Scientific Contributions
 ======
-* **[1]** Riou *et al.* Numerical simulation of flame lift-off dynamics in a hydrogen dual-swirl burner, *Proc. Combust. Inst.* (2026) (accepted)
-* **[2]** McDermott *et al.* An open-source anisotropic $k\text{-}\epsilon\text{-}v^2\text{-}f$ model for turbulent viscoelastic duct flows, *Phys. Fluids* (2023), doi: 10.1063/5.0159668
+* **[1]** **Riou**, Vilespy, Magnes, Poinsot, Daviller, Selle, Numerical simulation of flame lift-off dynamics in a hydrogen dual-swirl burner, *Proc. Combust. Inst.* (2026), doi:10.1016/j.proci.2026.106668
+* **[2]** McDermott, **Riou**, Resende, Wilson, Afonso, de Boer, An open-source anisotropic $k\text{-}\epsilon\text{-}v^2\text{-}f$ model for turbulent viscoelastic duct flows, *Phys. Fluids* (2023), doi: 10.1063/5.0159668
+* **[3]** **Riou** *et al.* Joint numerical and experimental study of a high-frequency thermoacoustic instability in a single hydrogen injector (preprint) 
+* **[4]** **Riou** *et al.* Large-Eddy Simulation of low-frequency thermoacoustic instability of a lifted swirled hydrogen flame (preprint)
 
 Talks and Poster Sessions
 ======
