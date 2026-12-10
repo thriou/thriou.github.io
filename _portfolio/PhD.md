@@ -1,11 +1,11 @@
 ---
 title: "PhD"
-excerpt: "Travaux et simulations réalisés durant mon doctorat"
+excerpt: "PhD works animations"
 collection: portfolio
 permalink: /portfolio/PhD/
 ---
 
-Voici les différents axes de recherche de ma thèse :
+In the following folders you can find some animations related to the different topics I studied during my PhD thesis:
 
 * [LF TAI](/portfolio/PhD/LF_TAI/)
 * [HF TAI](/portfolio/PhD/HF_TAI/)
