@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Low frequency thermoacoustic instability"
-permalink: /portfolio/PHD/LF_TAI/LF_TAI_1/
+permalink: /portfolio/PhD/LF_TAI/LF_TAI_1/
 author_profile: true
 ---
 
