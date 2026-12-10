@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Beyond_work"
+title: "Beyond work"
 permalink: /Beyond_work/
 author_profile: true
 mathjax: true
