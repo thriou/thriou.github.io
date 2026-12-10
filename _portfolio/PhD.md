@@ -8,4 +8,5 @@ permalink: /portfolio/PhD/
 Voici les différents axes de recherche de ma thèse :
 
 * [LF TAI](/portfolio/PhD/LF_TAI/)
-* [Axe 2 : Autre sujet](/portfolio/PhD/axe-2/)
+* [HF TAI](/portfolio/PhD/HF_TAI/)
+* [Lift-off](/portfolio/PhD/Lift-off/)
