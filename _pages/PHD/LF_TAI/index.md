@@ -5,7 +5,7 @@ permalink: /portfolio/PhD/LF_TAI/
 author_profile: true
 ---
 
-Voici les différentes simulations réalisées :
+Here are some animations related to low-frequency thermoacoustic instability in the HYLON hydrogen burner:
 
-- [Cas 1 : Instabilité thermoacoustique basse fréquence](/portfolio/PhD/LF_TAI/LF_TAI_1/)
-- [Cas 2 : Autre simulation](/portfolio/PhD/LF_TAI/cas-2/)
+- [Low-frequency thermoacoustic instability on mesh M40](/portfolio/PhD/LF_TAI/LF_TAI_1/)
+- [Low-frequency thermoacoustic instability on mesh M75](/portfolio/PhD/LF_TAI/LF_TAI_2/)
