@@ -2,10 +2,10 @@
 title: "PhD"
 excerpt: "Travaux et simulations réalisés durant mon doctorat"
 collection: portfolio
-permalink: /portfolio/phd/
+permalink: /portfolio/PhD/
 ---
 
 Voici les différents axes de recherche de ma thèse :
 
-* [Simulations](/portfolio/phd/LF_TAI/)
-* [Axe 2 : Autre sujet](/portfolio/phd/axe-2/)
+* [Simulations](/portfolio/PhD/LF_TAI/)
+* [Axe 2 : Autre sujet](/portfolio/PhD/axe-2/)
